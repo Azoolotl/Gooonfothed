@@ -1,15 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "gooonfothed",
+  "id": "godforged",
   "version": "${version}",
-  "name": "Gooonfothed",
-  "description": "A Fabric mod for Minecraft 1.21.11.",
+  "name": "GODFORGED",
+  "description": "Six divine gems with devastating, server-authoritative abilities for competitive SMP play.",
+  "authors": ["GODFORGED"],
+  "license": "MIT",
+  "icon": "assets/godforged/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "com.azoolotl.gooonfothed.Gooonfothed"
-    ]
+    "main": ["dev.azoolotl.godforged.GodForged"],
+    "client": ["dev.azoolotl.godforged.client.GodForgedClient"]
   },
+  "mixins": [
+    "godforged.mixins.json",
+    { "config": "godforged.client.mixins.json", "environment": "client" }
+  ],
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~1.21.11",
