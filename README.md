@@ -32,3 +32,4 @@ gradle build
 - Fabric Loader: 0.20.1
 - Fabric API: 0.141.7+1.21.11
 - Fabric Loom: 1.20-SNAPSHOT
+- Mappings: Mojang official (the maintained mapping route for 1.21.11)
